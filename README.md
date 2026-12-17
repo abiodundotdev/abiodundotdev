@@ -1,6 +1,6 @@
 ### Hi there 👋 👋 👋 👋 👋
 
-I'm a software engineer from Lagos, Nigeria 🌆
+I'm a senior mobile engineer with 7+ years of experience in software engineering, leading 5 mobile engineers at Moniepoint. I build business and personal financing features used by over 1 million people. I created Leak Sentry, a Flutter memory leak detector, and contribute to Dart Flow. Based in Lagos, open to remote roles.
 
 - 🔭 I’m currently working on integrating Microservice Architecture in Android
 - ☕ I’m learning how to be a better software engineer
